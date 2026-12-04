@@ -1,0 +1,21 @@
+{
+  "name": "soc-incident-tracker",
+  "version": "1.0.0",
+  "description": "Mini SOC Security Incident Tracker - Express + Node.js REST API with JWT auth, RBAC, audit log, rate limiting and login lockout",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "reset": "node src/scripts/reset.js",
+    "test": "node tests/e2e.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.24.12"
+  }
+}
